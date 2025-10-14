@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        /* @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap'); */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* font-family: "Roboto", sans-serif; */
+        }
+
+        nav {
+            height: 70px;
+            width: 100%;
+            background-color: grey;
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        nav img {
+            width: 90px;
+        }
+
+        .section-one {
+            height: 120vh;
+            background-color: grey;
+            align-content: center;
+            /* font-family: "Roboto", sans-serif;
+            font-weight: lighter; */
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 450px;
+            height: 600px;
+            background-color: white;
+            justify-content: center;
+            gap: 90px;
+            margin-top: 100px;
+            border: 1px solid grey;
+            border-radius: 10px;
+        }
+
+        .up {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .down {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .username {
+            display: flex;
+            background-color: white;
+            align-items: center;
+            width: 300px;
+            height: 30px;
+            border-radius: 5px;
+            gap: 5px;
+            padding: 5px;
+            border: 1px solid grey;
+        }
+
+        .username input {
+            padding: 5px;
+            width: 330px;
+            border: 0px;
+        }
+
+        input:focus-within {
+            outline-style: none;
+        }
+
+        .section-one button {
+            width: 300px;
+            height: 40px;
+            border-radius: 5px;
+            border: none;
+            /* font-family: "Roboto", sans-serif; */
+        }
+
+        footer {
+            display: flex;
+            width: 95%;
+            height: 120px;
+            background-color: black;
+            color: white;
+            justify-content: center;
+            margin: auto;
+            margin-top: 40px;
+            border-radius: 20px;
+
+        }
+
+        footer div {
+            display: flex;
+            align-items: center;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div class="section-one">
+        <nav>
+            <!-- <img src="upwork@logotyp.us.png" alt=""> -->
+        </nav>
+        <center>
+            <form>
+                <div class="up">
+                    <h2>Log in to Upwork</h2>
+                    <div class="username">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="#1f1f1f">
+                            <path
+                                d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z" />
+                        </svg>
+                        <input type="email" placeholder="Username or Email" id="email">
+                    </div>
+                    <div class="username">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="#1f1f1f">
+                            <path
+                                d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z" />
+                        </svg>
+                        <input type="password" placeholder="Password" id="password">
+                    </div>
+                    <button style="border: 1px solid grey; background-color: blue; color: white;"
+                        onclick="Login()">Login</button>
+                </div>
+                <div class="down">
+                    <h4>Don't have an Upwork account?</h4>
+                    <button style="background-color: white; width: 200px; color: #108a00;border: 1px solid green; "><a
+                            href="pre-signup.html" style="text-decoration: none; color: green;">Sign up</a></button>
+                </div>
+            </form>
+        </center>
+
+    </div>
+</body>
+
+</html>
+<script>
+
+    let database = []
+    let userObj1 = {
+        name: 'James',
+        email: 'laniranjames@gmail.com',
+        password: 'laniran123',
+    }
+    let userObj2 = {
+        name: 'David',
+        email: 'davidbakare@gmail.com',
+        password: 'bakare321',
+    }
+    let userObj3 = {
+        name: 'Chinedu',
+        email: 'chineduakpan@gmail.com',
+        password: 'akpan9876',
+    }
+    database.push(userObj1)
+    database.push(userObj2)
+    database.push(userObj3)
+    console.log(database);
+
+    function Login() {
+        let UserEmail = document.getElementById('email').value.trim()
+        let UserPassword = document.getElementById('password').value.trim()
+
+
+        if (!UserEmail || !UserPassword) {
+            alert('Input both fields')
+        } else if (database.find((userObj1, i) => { return userObj1.email === UserEmail || userObj1.password === UserPassword }),
+            database.find((userObj2, i) => { return userObj2.email === UserEmail || userObj2.password === UserPassword }),
+            database.find((userObj3, i) => { return userObj3.email === UserEmail || userObj3.password === UserPassword })) {
+            alert('Login successful')
+        } else if (database.find((userObj1, i) => { return userObj1.email === UserEmail || userObj1.password !== UserPassword }),
+            database.find((userObj2, i) => { return userObj2.email === UserEmail || userObj2.password !== UserPassword }),
+            database.find((userObj3, i) => { return userObj3.email === UserEmail || userObj3.password !== UserPassword })) {
+            alert('email address and password does not match')
+        } else{
+            alert('user does not exist')
+        }
+
+
+    }
+
+</script>
